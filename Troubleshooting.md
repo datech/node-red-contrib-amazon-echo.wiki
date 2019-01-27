@@ -5,9 +5,19 @@ New generation of Echo devices will try to connect to port 80 of Amazon Echo Hub
 * run Node-Red as root
 * configure hub to use port above 1024 and forward the traffic to port 80 - [Port Forward Tutorial](https://www.systutorials.com/816/port-forwarding-using-iptables/)
 
+***
+
 ### Node-Red in a Docker container
 Echo device will try to discover Amazon Echo Hub using SSDP protocol. In order to allow multicast messages to be routed you have to use host network.
 ```
 docker run -it --network host --user 0 --name mynodered nodered/node-red-docker
 ```
 Note: **--user 0** will run Node-Red with root user
+
+***
+
+### Echo cannot discover Amazon Echo Hub
+Check that:
+* Echo device and Node-Red machine are connected to one and the same network
+* if docker container is used to run the Node-Red, it is configured to use host network
+* the multicast traffic is not filtered
