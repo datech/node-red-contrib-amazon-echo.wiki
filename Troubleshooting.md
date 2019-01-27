@@ -10,4 +10,4 @@ Echo device will try to discover Amazon Echo Hub using SSDP protocol. In order t
 ```
 docker run -it --network host --user 0 --name mynodered nodered/node-red-docker
 ```
-Note: --user 0 will run Node-Red with root user
+Note: **--user 0** will run Node-Red with root user
