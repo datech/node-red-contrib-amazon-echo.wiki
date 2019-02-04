@@ -21,3 +21,6 @@ Check that:
 * Echo device and Node-Red machine are connected to one and the same network
 * if docker container is used to run the Node-Red, it is configured to use host network
 * the multicast traffic is not filtered
+
+### Light settings are reset after Node-Red restart
+Amazon Echo Hub uses Node-RED context feature to store device settings. By default, context is stored in memory only. In order to preserve the device settings after restart context storage has to be changed to **localfilesystem**. [Local File System Context](https://nodered.org/docs/user-guide/context#context-stores)
