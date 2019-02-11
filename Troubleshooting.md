@@ -1,10 +1,30 @@
 ### Error: listen EACCES: permission denied 0.0.0.0:80
 
-New generation of Echo devices will try to connect to port 80 of Amazon Echo Hub even if different port is configured. The TCP/IP port numbers below 1024 are special in that normal users are not allowed to run servers on them. In order to allow running the hub on port 80 you can do one of the following:
+All new generation of Echo devices, like Dot 3rd gen or Plus 2nd gen, will try to connect to port 80 of Amazon Echo Hub even if a different port is configured. The TCP/IP port numbers below 1024 are special in that normal users are not allowed to run servers on them. In order to allow running the hub on port 80 you can do one of the following:
 
-* run Node-Red as root
-* configure hub to use port above 1024 and forward the traffic to port 80 - [Port Forward Tutorial](https://www.systutorials.com/816/port-forwarding-using-iptables/)
+**Solution 1**
 
+Run Node-RED as root user
+
+```
+sudo node-red
+```
+
+**Solution 2**
+
+Configure hub to use port above 1024 and forward the traffic from port 80 - [Port Forward Tutorial](https://www.systutorials.com/816/port-forwarding-using-iptables/)
+
+_Example iptables commands to redirect the traffic to port 8080_
+```
+sudo iptables -I INPUT 1 -p tcp --dport 80 -j ACCEPT
+sudo iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080
+```
+
+_Example commands to save iptables settings_
+```
+sudo /etc/init.d/iptables-persistent save
+sudo /etc/init.d/iptables-persistent reload
+```
 ***
 
 ### Node-Red in a Docker container
