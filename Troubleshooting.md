@@ -44,5 +44,11 @@ Check that:
 
 ***
 
+### Alexa: "I am not quite sure what went wrong"
+Check that your Node-Red instance is not running on multiple network interfaces from the same network.
+For example, your Node-Red may be listening on ethernet and WiFi interfaces.
+
+***
+
 ### Device settings are reset after Node-Red restart
 Amazon Echo Hub uses Node-RED context feature to store device settings. By default, context is stored in memory only. In order to preserve the device settings after restart context storage has to be changed to **localfilesystem**. [Local File System Context](https://nodered.org/docs/user-guide/context#context-stores)
