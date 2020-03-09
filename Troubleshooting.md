@@ -45,8 +45,9 @@ Check that:
 ***
 
 ### Alexa: "I am not quite sure what went wrong"
-Check that your Node-Red instance is not running on multiple network interfaces from the same network.
-For example, your Node-Red may be listening on ethernet and WiFi interfaces.
+* Check that your Node-Red instance is not running on multiple network interfaces from the same network.
+For example, your Node-Red may be listening on ethernet and WiFi interfaces. [Issue #77](../../issues/77)
+* Restart your Alexa devices. [Issue #81](../../issues/81)
 
 ***
 
