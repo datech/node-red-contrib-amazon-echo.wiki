@@ -25,6 +25,13 @@ _Example commands to save iptables settings_
 sudo /etc/init.d/iptables-persistent save
 sudo /etc/init.d/iptables-persistent reload
 ```
+
+**Solution 3**
+
+Proxy port 80
+
+Solution is described in [Issue #89](../../issues/89)
+
 ***
 
 ### Node-Red in a Docker container
