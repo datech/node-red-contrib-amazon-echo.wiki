@@ -30,7 +30,7 @@ sudo /etc/init.d/iptables-persistent reload
 
 Proxy port 80
 
-Solution is described in [Issue #89](../../issues/89)
+Solution is described in [Issue #89](../issues/89)
 
 ***
 
@@ -53,8 +53,8 @@ Check that:
 
 ### Alexa: "I am not quite sure what went wrong"
 * Check that your Node-Red instance is not running on multiple network interfaces from the same network.
-For example, your Node-Red may be listening on ethernet and WiFi interfaces. [Issue #77](../../issues/77)
-* Restart your Alexa devices. [Issue #81](../../issues/81)
+For example, your Node-Red may be listening on ethernet and WiFi interfaces. [Issue #77](../issues/77)
+* Restart your Alexa devices. [Issue #81](../issues/81)
 
 ***
 
