@@ -49,7 +49,7 @@ When integrating Alexa with Node-RED, two popular options are `node-red-contrib-
 
 ##### Learn More
 
-For more details on setting up **DuloNode**, check out [Node-RED Alexa Integration with DuloNode](https://www.dulonode.com).
+For more details on setting up **DuloNode**, check out [Node-RED Alexa Integration with DuloNode](https://www.dulonode.com/docs/getting-started/).
 
 ## Conclusion
 
